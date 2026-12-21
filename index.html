@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="icon" href="data:,"><title>Midnight Ramen • Tokyo delivery run</title>
+<link rel="stylesheet" href="style.css">
+<body data-mode="home">
+<canvas id="world"></canvas><div id="shade"></div>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="bowl" viewBox="0 0 64 52"><path fill="currentColor" d="M2 23h60c-2 13-14 22-30 22S4 36 2 23M19 46h26v4H19Z"/><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" d="m36 24 24-19M29 24 49 2M11 16c7-5-5-7 2-13m7 13c7-5-5-7 2-13m7 13c7-5-5-7 2-13"/></symbol>
+</defs></svg>
+<header><div class="mark"><svg><use href="#bowl"/></svg><div>深夜食堂<small>AFTER HOURS</small></div></div>
+<div class="tools"><button id="sound" aria-label="Toggle sound" title="Sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M15 8q4 4 0 8M18 5q7 7 0 14"/><path id="mute" d="m16 9 6 6m0-6-6 6"/></svg></button>
+<button id="full" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+<button id="pause" aria-label="Pause" title="Pause" hidden><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></svg></button></div></header>
+<main id="home">
+<div class="eyebrow"><i></i>TOKYO &nbsp; / &nbsp; 23:58</div>
+<h1><span>MIDNIGHT</span><span>RAMEN</span></h1>
+<div class="sub">One last delivery. Beat the last train.<br>Keep the broth in the bowl.</div>
+<div class="buttons"><button id="start" class="red">Start run <b>➜</b></button><button id="help">How to play</button></div>
+</main>
+<footer id="foot"><button id="route"> <span>⇄</span> <strong id="choice">Last train</strong> <small>3.6 KM</small></button><div id="best"></div></footer>
+<div id="hud" hidden>
+<div id="top"><div class="info"><span id="zone"></span><span id="distance"></span></div><div class="bar"><i id="progress"></i></div><div id="clock"></div></div>
+<div id="callout"></div><div id="message"></div>
+<div id="gauge"><div><span id="speed"></span> KM/H</div><div class="info">BOOST <span id="points"></span></div><div class="bar"><i id="boost"></i></div></div>
+<div id="order"><div id="soup"><i></i></div><div><div class="info">BROTH</div><strong id="percent"></strong></div></div>
+<div id="touch"><button data-code="ArrowLeft">◀</button><button data-code="ArrowRight">▶</button><button data-code="ArrowDown">Brake</button><button data-code="Space" class="red">Boost</button></div>
+</div>
+<div id="modal" hidden><section><div id="tag" class="eyebrow"></div><h2></h2><article></article><div class="buttons"><button class="red" id="yes"></button><button id="no"></button></div></section></div>
+<div id="flash"></div>
+<script type="module" src="main.js"></script>
+</body></html>
